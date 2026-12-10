@@ -117,7 +117,7 @@ Through this project, I gained practical experience creating and managing a smal
 
 I developed a better understanding of Active Directory administration, user and group management, file permissions, DNS resolution, DHCP client configuration and basic network troubleshooting.
 
-I also practised investigating technical issues, identifying likely causes, applying fixes and verifying that services were working correctly.
+I also practised investigating technical issues, identifying likely causes, applying fixes and testing the results of troubleshooting.
 
 This project represents my practical learning and development towards an entry-level IT Support / Help Desk role.
 
