@@ -68,7 +68,7 @@ I also created troubleshooting scenarios to simulate common problems an IT suppo
 **Resolution:**
 - Corrected the client's preferred DNS server to `192.168.56.10`.
 - Flushed the DNS resolver cache.
-- Retested DNS resolution.
+- Confirmed that the Windows Server DNS service responded successfully to a direct query; final client-side resolution after the DNS change was not recorded.
 
 ### 6. DHCP / IP Configuration Troubleshooting
 
